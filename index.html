@@ -2756,7 +2756,8 @@
                             ...r,
                             title: sessionLabel(r.name),
                             metaLine: ['Status: ' + r.status, r.programs.length + ' Program Pengajian'],
-                            sections: [programSection(r.programs, { narrative: programNarrative(r.programs, 'dalam sidang ini') })]
+                            // Rumusan naratif hanya untuk laporan Keseluruhan — tiada dalam PDF sidang
+                            sections: [programSection(r.programs)]
                         });
                     };
 
